@@ -1,0 +1,11 @@
+#ifndef __SVISOR_H_AMD64_HARDCODED
+#define __SVISOR_H_AMD64_HARDCODED
+
+// for my convenience :v
+
+#define FLAG_MMIO_ADDR_START 0x00000000febfe000
+#define FLAG_MMIO_ADDR_END 0x00000000fec00000
+
+#define APIC_TIMER_INIT_COUNT 1
+
+#endif
